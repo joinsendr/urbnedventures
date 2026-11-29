@@ -51,6 +51,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/refunds" className="transition-colors hover:text-foreground">
+                  Refund Policy
+                </Link>
+              </li>
+              <li>
                 <Link to="/terms" className="transition-colors hover:text-foreground">
                   Terms of Service
                 </Link>
